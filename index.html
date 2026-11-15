@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>thock Support</title>
+<meta name="description" content="Help and contact for thock, the keycap fidget toy for iPhone.">
+<link rel="stylesheet" href="style.css">
+<script>
+  // ?lang=ko / ?lang=en, else the browser language
+  (function () {
+    var q = new URLSearchParams(location.search).get('lang');
+    var l = q || ((navigator.language || 'en').slice(0, 2) === 'ko' ? 'ko' : 'en');
+    document.documentElement.lang = l === 'ko' ? 'ko' : 'en';
+  })();
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="./">thock</a>
+    <div class="lang"><a href="?lang=en" data-l="en">EN</a><a href="?lang=ko" data-l="ko">한국어</a></div>
+  </header>
+
+  <div class="en">
+    <h1>Support</h1>
+    <p class="sub">thock is a keycap fidget toy for iPhone. Press the key. That's it.</p>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Questions, bugs or ideas. We usually reply within a few days.</p>
+      <a class="mail" href="mailto:thock.app@gmail.com?subject=thock%20support">thock.app@gmail.com</a>
+    </div>
+
+    <h2>Restore purchases</h2>
+    <p>Bought a drop keycap on another iPhone or after reinstalling? Open <b>Custom</b>, tap the gear, then <b>Restore purchases</b>. Use the same Apple Account you bought it with.</p>
+
+    <h2>No sound</h2>
+    <p>thock follows the iPhone's Silent mode. Turn Silent mode off, turn the volume up, and check that <b>Sound</b> is on in thock's Settings.</p>
+
+    <h2>No vibration</h2>
+    <p>Check that <b>Haptics</b> is on in thock's Settings, and that System Haptics is on in iPhone Settings › Sounds &amp; Haptics.</p>
+
+    <h2>Progress after deleting the app</h2>
+    <p>Your presses, tokens and items are saved on your iPhone only. Deleting the app deletes them. Drop keycaps you paid for can always be restored (see above).</p>
+
+    <h2>Refunds</h2>
+    <p>Payments are handled by Apple. To ask for a refund, go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+  </div>
+
+  <div class="ko">
+    <h1>고객 지원</h1>
+    <p class="sub">thock은 아이폰용 키캡 피젯 토이입니다. 키캡을 누르면 끝.</p>
+
+    <div class="card">
+      <h2>문의</h2>
+      <p>궁금한 점, 오류, 아이디어 모두 보내 주세요. 보통 며칠 안에 답장드립니다.</p>
+      <a class="mail" href="mailto:thock.app@gmail.com?subject=thock%20%EB%AC%B8%EC%9D%98">thock.app@gmail.com</a>
+    </div>
+
+    <h2>구매 복원</h2>
+    <p>다른 아이폰에서 샀거나 앱을 다시 설치했다면 <b>Custom</b> → 톱니 → <b>Restore purchases</b>를 누르세요. 구매할 때 쓴 Apple 계정이어야 합니다.</p>
+
+    <h2>소리가 안 나요</h2>
+    <p>thock은 아이폰 무음 모드를 따릅니다. 무음 모드를 끄고 볼륨을 올린 뒤, thock 설정에서 <b>Sound</b>가 켜져 있는지 확인하세요.</p>
+
+    <h2>진동이 안 와요</h2>
+    <p>thock 설정에서 <b>Haptics</b>가 켜져 있는지, 아이폰 설정 › 사운드 및 햅틱에서 시스템 햅틱이 켜져 있는지 확인하세요.</p>
+
+    <h2>앱을 지우면 기록은요?</h2>
+    <p>누른 횟수, 토큰, 아이템은 아이폰 안에만 저장됩니다. 앱을 지우면 함께 지워집니다. 돈을 내고 산 드롭 키캡은 언제든 구매 복원으로 되찾을 수 있습니다.</p>
+
+    <h2>환불</h2>
+    <p>결제는 Apple이 처리합니다. 환불은 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>에서 요청하세요.</p>
+  </div>
+
+  <nav class="links">
+    <a href="privacy.html">Privacy Policy · 개인정보 처리방침</a>
+    <a href="terms.html">Terms · 이용약관</a>
+  </nav>
+</div>
+<script>
+  var l = document.documentElement.lang;
+  document.querySelectorAll('.lang a').forEach(function (a) { if (a.dataset.l === l) a.classList.add('on'); });
+  // keep the language when moving between pages
+  document.querySelectorAll('nav.links a, .logo').forEach(function (a) { a.href += (a.href.indexOf('?') < 0 ? '?' : '&') + 'lang=' + l; });
+</script>
+</body>
+</html>
